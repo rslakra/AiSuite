@@ -38,7 +38,7 @@ jobs:
     # Submodules (aisuite-core, AutomotiveChatbot) use SSH URLs and have their own workflows,
     # so they are intentionally not checked out here.
     - name: Checkout repository
-      uses: actions/checkout@v5
+      uses: actions/checkout@v7
 
     - name: Initialize CodeQL
       uses: github/codeql-action/init@v4
